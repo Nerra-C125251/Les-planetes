@@ -40,7 +40,7 @@ let section = document.getElementById("lesPlanetes")
 planetes.forEach(planete=>{
     //Je construit le template en injectant la donnée
     let template = `<div class="card">
-        <img src="images_planetes/${planete.image}" alt="">
+        <img src="image/${planete.image}" alt="">
         <h2>${planete.nom}</h2>
     </div>`
     //Je l'envoie dans le document là où je souhaite l'afficher
